@@ -1,0 +1,16 @@
+name: geoml-course
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python>=3.11
+  - gdal
+  - rasterio
+  - geopandas
+  - shapely
+  - pyproj
+  - xarray
+  - rioxarray
+  - numpy
+  - pytest
+  - jupyterlab
